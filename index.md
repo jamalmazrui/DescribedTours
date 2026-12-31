@@ -4,7 +4,7 @@ subtitle: "A Directory of 51 Free Audio-Described Tours of Notable Places, Objec
 description: "Free recorded tours, for blind and low-vision listeners, that describe notable museums, parks, landmarks, historic homes, artworks, and images, each heading linking straight to the recording, and the whole set playable as one list."
 author: "Jamal Mazrui"
 date: "November 2026"
-version: "v1.3.0"
+version: "v1.3.1"
 lang: en-US
 license: "CC BY-SA 4.0"
 license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -15,6 +15,8 @@ keywords:
   - museums
   - national parks
 ---
+
+Version 1.3.1, November 2026
 
 ## Introduction {#introduction}
 
@@ -61,7 +63,7 @@ The list grew from the Audio Description Project (ADP) of the American Council o
 - 51 tours in 5 groups; the largest is [Historic Homes and History Museums](#cat-historic-homes-and-history-museums), with 22.
 - 40 of the 51 come from ACB's convention podcast; the other 11 were posted by the places themselves.
 - Of the 43 tours with a known length, half run 52 minutes or less, yet the longest, [White House Visitor Center Exhibits](#tour-white-house-visitor-center-exhibits), runs 254 minutes.
-- 133 tracks can also be played on their own, under the tours they belong to.
+- 132 tracks can also be played on their own, under the tours they belong to.
 - 12 tours are in Washington, DC, more than in any other place.
 
 ## Art Museums (7) {#cat-art-museums}
@@ -72,7 +74,7 @@ Paintings, sculpture and the buildings that hold them.
 
 The art museum on its hilltop campus.
 
-[Source page](https://acbmedia.org/2022/11/22/tour-14-the-getty-museum/)
+[Source page](https://acbmedia.org/2022/11/22/tour-14-the-getty-museum/){: aria-label="Source page for The Getty Museum"}
 
 **Describer:** Audio Description Associates
 
@@ -86,7 +88,7 @@ The art museum on its hilltop campus.
 
 The sound, light, touch and scale of Frank Lloyd Wright's building.
 
-[Source page](https://acbmedia.org/2022/11/22/tour-16-the-minds-eye-guggenheim/)
+[Source page](https://acbmedia.org/2022/11/22/tour-16-the-minds-eye-guggenheim/){: aria-label="Source page for The Mind's Eye: Guggenheim Museum"}
 
 **Describer:** Audio Description Associates
 
@@ -100,7 +102,7 @@ The sound, light, touch and scale of Frank Lloyd Wright's building.
 
 Five works described by volunteer describers. The link plays the first, Van Gogh's Olive Trees.
 
-[Source page](https://new.artsmia.org/verbal-descriptions/)
+[Source page](https://new.artsmia.org/verbal-descriptions/){: aria-label="Source page for Minneapolis Institute of Art: Verbal Descriptions"}
 
 **Place:** Minneapolis, Minnesota
 
@@ -118,7 +120,7 @@ Five works described by volunteer describers. The link plays the first, Van Gogh
 
 A described track for each of 19 works on the West Building tour. The link plays the first, Death and the Miser.
 
-[Source page](https://www.nga.gov/visit/tours-guides/audio-tours/west-building-tour-verbal-descriptions)
+[Source page](https://www.nga.gov/visit/tours-guides/audio-tours/west-building-tour-verbal-descriptions){: aria-label="Source page for National Gallery of Art: West Building Verbal Descriptions"}
 
 **Place:** Washington, DC
 
@@ -150,7 +152,7 @@ A described track for each of 19 works on the West Building tour. The link plays
 
 Famous paintings described one at a time. The link plays Van Gogh's Sunflowers.
 
-[Source page](https://www.nationalgallery.org.uk/audio/audio-descriptions/vincent-van-gogh-s-sunflowers)
+[Source page](https://www.nationalgallery.org.uk/audio/audio-descriptions/vincent-van-gogh-s-sunflowers){: aria-label="Source page for National Gallery: Audio Descriptions"}
 
 **More:** [The other 50 descriptions](https://nationalgallery.org.uk/audio/audio-descriptions), each on its own page with a player, include The Hay Wain, The Fighting Temeraire and The Arnolfini Portrait.
 
@@ -162,7 +164,7 @@ Famous paintings described one at a time. The link plays Van Gogh's Sunflowers.
 
 Portraits of the presidents.
 
-[Source page](https://acbmedia.org/2022/11/22/tour-02-presidential-portraits/)
+[Source page](https://acbmedia.org/2022/11/22/tour-02-presidential-portraits/){: aria-label="Source page for Presidential Portraits"}
 
 **Describer:** Audio Description Associates
 
@@ -176,7 +178,7 @@ Portraits of the presidents.
 
 The Dali collection on the waterfront.
 
-[Source page](https://acbmedia.org/2022/11/22/tour-01-the-salvador-dali-museum/)
+[Source page](https://acbmedia.org/2022/11/22/tour-01-the-salvador-dali-museum/){: aria-label="Source page for The Salvador Dali Museum"}
 
 **Describer:** Audio Description Associates
 
@@ -194,7 +196,7 @@ The Capitol, the White House, memorials and forts.
 
 The fort on Governors Island.
 
-[Source page](https://acbmedia.org/2022/11/22/tour-34-castle-williams-national-park-service/)
+[Source page](https://acbmedia.org/2022/11/22/tour-34-castle-williams-national-park-service/){: aria-label="Source page for Castle Williams"}
 
 **Describer:** Q Media
 
@@ -208,7 +210,7 @@ The fort on Governors Island.
 
 The island fort west of Key West.
 
-[Source page](https://acbmedia.org/2022/11/22/tour-05-dry-tortugas-national-park-fort-jefferson/)
+[Source page](https://acbmedia.org/2022/11/22/tour-05-dry-tortugas-national-park-fort-jefferson/){: aria-label="Source page for Fort Jefferson, Dry Tortugas National Park"}
 
 **Describer:** Audio Description Associates
 
@@ -222,7 +224,7 @@ The island fort west of Key West.
 
 The White House, in the revised version of the tour.
 
-[Source page](https://acbmedia.org/2022/11/22/tour-04-the-peoples-house-revised/)
+[Source page](https://acbmedia.org/2022/11/22/tour-04-the-peoples-house-revised/){: aria-label="Source page for The People's House"}
 
 **Describer:** Audio Description Associates
 
@@ -240,7 +242,7 @@ The White House, in the revised version of the tour.
 
 The full described tour, with directions for finding your way. Each of its 33 stops can also be played on its own.
 
-[Source page](https://visitthecapitol.gov/visit/accessibility-services/audio-described-tour)
+[Source page](https://visitthecapitol.gov/visit/accessibility-services/audio-described-tour){: aria-label="Source page for U.S. Capitol Visitor Center: Exhibition Hall"}
 
 **Length:** 95 minutes
 
@@ -288,7 +290,7 @@ The full described tour, with directions for finding your way. Each of its 33 st
 
 The Iwo Jima memorial.
 
-[Source page](https://acbmedia.org/2022/11/22/tour-31-us-marine-corps-war-memorial/)
+[Source page](https://acbmedia.org/2022/11/22/tour-31-us-marine-corps-war-memorial/){: aria-label="Source page for U.S. Marine Corps War Memorial"}
 
 **Describer:** Hartley
 
@@ -302,7 +304,7 @@ The Iwo Jima memorial.
 
 The exhibits at the visitor center.
 
-[Source page](https://acbmedia.org/2022/11/22/tour-33-white-house-visitor-center-exhibits/)
+[Source page](https://acbmedia.org/2022/11/22/tour-33-white-house-visitor-center-exhibits/){: aria-label="Source page for White House Visitor Center Exhibits"}
 
 **Describer:** Hartley
 
@@ -320,7 +322,7 @@ The homes of presidents and writers, and museums of history.
 
 A temporary Smithsonian exhibit.
 
-[Source page](https://acbmedia.org/2022/11/22/tour-29-smithsonian-temporary-exhibit-100-years-of-americas-national-park-service/)
+[Source page](https://acbmedia.org/2022/11/22/tour-29-smithsonian-temporary-exhibit-100-years-of-americas-national-park-service/){: aria-label="Source page for 100 Years of America's National Park Service"}
 
 **Describer:** Hartley
 
@@ -334,7 +336,7 @@ A temporary Smithsonian exhibit.
 
 The burial ground of free and enslaved Africans.
 
-[Source page](https://acbmedia.org/2022/11/22/tour-20-african-burial-grounds/)
+[Source page](https://acbmedia.org/2022/11/22/tour-20-african-burial-grounds/){: aria-label="Source page for African Burial Ground National Monument"}
 
 **Describer:** Hartley
 
@@ -348,7 +350,7 @@ The burial ground of free and enslaved Africans.
 
 A Smithsonian exhibit.
 
-[Source page](https://acbmedia.org/2022/11/22/tour-07-and-a-star-to-steer-her-by-the-smithsonian-institute/)
+[Source page](https://acbmedia.org/2022/11/22/tour-07-and-a-star-to-steer-her-by-the-smithsonian-institute/){: aria-label="Source page for And a Star to Steer Her By"}
 
 **Describer:** Audio Description Associates
 
@@ -362,7 +364,7 @@ A Smithsonian exhibit.
 
 The museum under Franklin Court, at Independence National Historical Park.
 
-[Source page](https://acbmedia.org/2021/06/27/benjamin-franklin-museum-audio-described-tour/)
+[Source page](https://acbmedia.org/2021/06/27/benjamin-franklin-museum-audio-described-tour/){: aria-label="Source page for Benjamin Franklin Museum"}
 
 **Length:** 205 minutes
 
@@ -374,7 +376,7 @@ The museum under Franklin Court, at Independence National Historical Park.
 
 Dickens's London townhouse, as one recording. The same tour is also in tracks, with directions between rooms.
 
-[Source page](https://dickensmuseum.com/blogs/explore/audio-described-tours)
+[Source page](https://dickensmuseum.com/blogs/explore/audio-described-tours){: aria-label="Source page for Charles Dickens Museum"}
 
 **Place:** London
 
@@ -408,7 +410,7 @@ Dickens's London townhouse, as one recording. The same tour is also in tracks, w
 
 A described video walk through President Bill Clinton's first home. It is a video.
 
-[Source page](https://www.nps.gov/wicl/learn/photosmultimedia/virtualtour.htm)
+[Source page](https://www.nps.gov/wicl/learn/photosmultimedia/virtualtour.htm){: aria-label="Source page for Clinton Birthplace Home"}
 
 **Length:** 15 minutes
 
@@ -420,7 +422,7 @@ A described video walk through President Bill Clinton's first home. It is a vide
 
 The memorial to the passengers and crew of United Flight 93.
 
-[Source page](https://acbmedia.org/2022/11/22/tour-12-flight-93-national-memorial-visitors-center/)
+[Source page](https://acbmedia.org/2022/11/22/tour-12-flight-93-national-memorial-visitors-center/){: aria-label="Source page for Flight 93 National Memorial Visitor Center"}
 
 **Describer:** Audio Description Associates
 
@@ -434,7 +436,7 @@ The memorial to the passengers and crew of United Flight 93.
 
 The presidential library, in four episodes. The link plays parts 1 to 4.
 
-[Source page](https://acbmedia.org/2022/11/22/tour-19-01-franklin-delano-roosevelt-library-parts-1-4/)
+[Source page](https://acbmedia.org/2022/11/22/tour-19-01-franklin-delano-roosevelt-library-parts-1-4/){: aria-label="Source page for Franklin Delano Roosevelt Library"}
 
 **Describer:** Audio Description Associates
 
@@ -454,7 +456,7 @@ The presidential library, in four episodes. The link plays parts 1 to 4.
 
 Truman's home.
 
-[Source page](https://acbmedia.org/2022/11/22/tour-22-harry-s-truman-national-historic-site/)
+[Source page](https://acbmedia.org/2022/11/22/tour-22-harry-s-truman-national-historic-site/){: aria-label="Source page for Harry S Truman National Historic Site"}
 
 **Describer:** Hartley
 
@@ -468,7 +470,7 @@ Truman's home.
 
 The park brochure in 18 short clips. The link plays the overview.
 
-[Source page](https://www.nps.gov/hofr/planyourvisit/brochure-audio.htm)
+[Source page](https://www.nps.gov/hofr/planyourvisit/brochure-audio.htm){: aria-label="Source page for Home of Franklin D. Roosevelt: Described Brochure"}
 
 **Place:** Hyde Park, New York
 
@@ -499,7 +501,7 @@ The park brochure in 18 short clips. The link plays the overview.
 
 The battlefield.
 
-[Source page](https://acbmedia.org/2022/11/22/tour-35-horseshoe-bend-national-battlefield-park-national-park-service-audio-described-tour-produced-by-q-media/)
+[Source page](https://acbmedia.org/2022/11/22/tour-35-horseshoe-bend-national-battlefield-park-national-park-service-audio-described-tour-produced-by-q-media/){: aria-label="Source page for Horseshoe Bend National Military Park"}
 
 **Describer:** Q Media
 
@@ -513,7 +515,7 @@ The battlefield.
 
 Garfield's home.
 
-[Source page](https://acbmedia.org/2022/11/22/tour-24-james-a-garfield-national-historic-site/)
+[Source page](https://acbmedia.org/2022/11/22/tour-24-james-a-garfield-national-historic-site/){: aria-label="Source page for James A. Garfield National Historic Site"}
 
 **Describer:** Hartley
 
@@ -527,7 +529,7 @@ Garfield's home.
 
 The plantation at Timucuan Ecological and Historic Preserve.
 
-[Source page](https://acbmedia.org/2022/11/22/tour-30-timu-kingsley-plantation/)
+[Source page](https://acbmedia.org/2022/11/22/tour-30-timu-kingsley-plantation/){: aria-label="Source page for Kingsley Plantation"}
 
 **Describer:** Hartley
 
@@ -541,7 +543,7 @@ The plantation at Timucuan Ecological and Historic Preserve.
 
 A National Park Service museum of the gold rush.
 
-[Source page](https://acbmedia.org/2022/11/22/tour-36-klondike-gold-rush-museum-national-park-service/)
+[Source page](https://acbmedia.org/2022/11/22/tour-36-klondike-gold-rush-museum-national-park-service/){: aria-label="Source page for Klondike Gold Rush Museum"}
 
 **Describer:** Q Media
 
@@ -553,7 +555,7 @@ A National Park Service museum of the gold rush.
 
 Johnson's birthplace and ranch.
 
-[Source page](https://acbmedia.org/2022/11/22/tour-25-lyndon-b-johnson-national-historical-park/)
+[Source page](https://acbmedia.org/2022/11/22/tour-25-lyndon-b-johnson-national-historical-park/){: aria-label="Source page for Lyndon B. Johnson National Historical Park"}
 
 **Describer:** Hartley
 
@@ -567,7 +569,7 @@ Johnson's birthplace and ranch.
 
 A described video tour of a house on the Revolutionary War battlefield. It is a video.
 
-[Source page](https://www.nps.gov/media/video/view.htm?id=9E8AB234-D7F5-417E-BC58-1DE3ADA63B0B)
+[Source page](https://www.nps.gov/media/video/view.htm?id=9E8AB234-D7F5-417E-BC58-1DE3ADA63B0B){: aria-label="Source page for Neilson House"}
 
 **Length:** 2 minutes
 
@@ -579,7 +581,7 @@ A described video tour of a house on the Revolutionary War battlefield. It is a 
 
 Two buildings at Independence National Historical Park.
 
-[Source page](https://acbmedia.org/2022/11/22/tour-23-independence-old-city-hall-and-congress-hall/)
+[Source page](https://acbmedia.org/2022/11/22/tour-23-independence-old-city-hall-and-congress-hall/){: aria-label="Source page for Old City Hall and Congress Hall"}
 
 **Describer:** Hartley
 
@@ -593,7 +595,7 @@ Two buildings at Independence National Historical Park.
 
 The flag that inspired the national anthem, at the National Museum of American History.
 
-[Source page](https://acbmedia.org/2022/11/22/tour-08-the-star-spangled-banner-the-smithsonian-institute/)
+[Source page](https://acbmedia.org/2022/11/22/tour-08-the-star-spangled-banner-the-smithsonian-institute/){: aria-label="Source page for The Star-Spangled Banner"}
 
 **Describer:** Audio Description Associates
 
@@ -607,7 +609,7 @@ The flag that inspired the national anthem, at the National Museum of American H
 
 Excerpts from the museum.
 
-[Source page](https://acbmedia.org/2022/11/22/tour-17-us-olympics-and-paralympic-museum-excerpts/)
+[Source page](https://acbmedia.org/2022/11/22/tour-17-us-olympics-and-paralympic-museum-excerpts/){: aria-label="Source page for U.S. Olympic and Paralympic Museum"}
 
 **Describer:** Audio Description Associates
 
@@ -621,7 +623,7 @@ Excerpts from the museum.
 
 The museum, as presented at ACB's convention.
 
-[Source page](https://acbmedia.org/2022/11/22/tour-06-the-united-states-holocaust-memorial-and-museum/)
+[Source page](https://acbmedia.org/2022/11/22/tour-06-the-united-states-holocaust-memorial-and-museum/){: aria-label="Source page for United States Holocaust Memorial Museum"}
 
 **Describer:** Audio Description Associates
 
@@ -635,7 +637,7 @@ The museum, as presented at ACB's convention.
 
 Both halls and their architecture described, with directions between them. The link plays the Hall of Witness.
 
-[Source page](https://www.ushmm.org/information/visit-the-museum/museum-accessibility/audio-tour-of-the-museums-hall-of-witness-and-hall-of-remembrance)
+[Source page](https://www.ushmm.org/information/visit-the-museum/museum-accessibility/audio-tour-of-the-museums-hall-of-witness-and-hall-of-remembrance){: aria-label="Source page for United States Holocaust Memorial Museum: Hall of Witness and Hall of Remembrance"}
 
 **Place:** Washington, DC
 
@@ -648,7 +650,6 @@ Both halls and their architecture described, with directions between them. The l
 - [To the second level by stairs](https://vault.ushmm.org/adaptivemedia/rendition/id_59f626bd6004fa425432a9663e21dc5b01eee6fd) (2 minutes)
 - [Hall of Remembrance](https://vault.ushmm.org/adaptivemedia/rendition/id_3cebd3a7cb57e5769300b8e04d0329d244ac7518) (15 minutes)
 - [Back to coat check by elevator, and conclusion](https://vault.ushmm.org/adaptivemedia/rendition/id_137bca249d98f66bec042c6ca9045683ae4b07df) (2 minutes)
-- [Back to coat check by stairs, and conclusion](https://www.ushmm.org/m/audio/9-End-Stairs.mp3)
 - [Using the museum's listening device](https://vault.ushmm.org/adaptivemedia/rendition/id_66325b35a15b9fce8653a14e135f346412c2eff5) (2 minutes)
 - [To the restrooms from coat check by elevator](https://vault.ushmm.org/adaptivemedia/rendition/id_22d9aa66c2886041416513a1fe67c3d93141f75f) (4 minutes)
 - [To the restrooms from coat check by stairs](https://vault.ushmm.org/adaptivemedia/rendition/id_3f9b4a0247b621ff283d2bd026bee90b9d76639c) (3 minutes)
@@ -657,7 +658,7 @@ Both halls and their architecture described, with directions between them. The l
 
 The World War II park.
 
-[Source page](https://acbmedia.org/2022/11/22/tour-32-war-in-the-pacific-national-historical-park/)
+[Source page](https://acbmedia.org/2022/11/22/tour-32-war-in-the-pacific-national-historical-park/){: aria-label="Source page for War in the Pacific National Historical Park"}
 
 **Describer:** Hartley
 
@@ -675,7 +676,7 @@ Parks, refuges, gardens and the visitor centers that introduce them.
 
 The islands off the coast of Southern California.
 
-[Source page](https://acbmedia.org/2022/11/22/tour-11-channel-islands-national-park/)
+[Source page](https://acbmedia.org/2022/11/22/tour-11-channel-islands-national-park/){: aria-label="Source page for Channel Islands National Park"}
 
 **Describer:** Audio Description Associates
 
@@ -689,7 +690,7 @@ The islands off the coast of Southern California.
 
 The garden north of Chicago.
 
-[Source page](https://acbmedia.org/2022/11/22/tour-10-chicago-botanical-garden/)
+[Source page](https://acbmedia.org/2022/11/22/tour-10-chicago-botanical-garden/){: aria-label="Source page for Chicago Botanic Garden"}
 
 **Describer:** Audio Description Associates
 
@@ -703,7 +704,7 @@ The garden north of Chicago.
 
 The volcano park.
 
-[Source page](https://acbmedia.org/2022/11/22/tour-21-haleakala-national-park/)
+[Source page](https://acbmedia.org/2022/11/22/tour-21-haleakala-national-park/){: aria-label="Source page for Haleakala National Park"}
 
 **Describer:** Hartley
 
@@ -717,7 +718,7 @@ The volcano park.
 
 A wildlife refuge, from the 2024 convention.
 
-[Source page](https://acbmedia.org/2024/08/01/marais-des-cygnes-national-wildlife-reserve-kansas-audio-described-tour/)
+[Source page](https://acbmedia.org/2024/08/01/marais-des-cygnes-national-wildlife-reserve-kansas-audio-described-tour/){: aria-label="Source page for Marais des Cygnes National Wildlife Refuge"}
 
 **Describer:** Q Media
 
@@ -731,7 +732,7 @@ A wildlife refuge, from the 2024 convention.
 
 The visitor center high on the mountain.
 
-[Source page](https://acbmedia.org/2022/11/22/tour-26-mount-rainer-paradise-visitor-center/)
+[Source page](https://acbmedia.org/2022/11/22/tour-26-mount-rainer-paradise-visitor-center/){: aria-label="Source page for Mount Rainier: Paradise Visitor Center"}
 
 **Describer:** Hartley
 
@@ -745,7 +746,7 @@ The visitor center high on the mountain.
 
 The historic road through Mississippi, Alabama and Tennessee.
 
-[Source page](https://acbmedia.org/2022/11/22/tour-27-natchez-trace-parkway-nps/)
+[Source page](https://acbmedia.org/2022/11/22/tour-27-natchez-trace-parkway-nps/){: aria-label="Source page for Natchez Trace Parkway"}
 
 **Describer:** Hartley
 
@@ -757,7 +758,7 @@ The historic road through Mississippi, Alabama and Tennessee.
 
 The park brochure in 13 clips, from the gorge's history to its bridge. The link plays the quick overview.
 
-[Source page](https://www.nps.gov/neri/planyourvisit/audio-described-park-brochure.htm)
+[Source page](https://www.nps.gov/neri/planyourvisit/audio-described-park-brochure.htm){: aria-label="Source page for New River Gorge National Park and Preserve: Described Brochure"}
 
 **Place:** West Virginia
 
@@ -783,7 +784,7 @@ The park brochure in 13 clips, from the gorge's history to its bridge. The link 
 
 At Great Smoky Mountains National Park.
 
-[Source page](https://acbmedia.org/2022/11/22/tour-37-oconaluftee-visitor-center-great-smoky-mountains-national-park/)
+[Source page](https://acbmedia.org/2022/11/22/tour-37-oconaluftee-visitor-center-great-smoky-mountains-national-park/){: aria-label="Source page for Oconaluftee Visitor Center"}
 
 **Describer:** Q Media
 
@@ -797,7 +798,7 @@ At Great Smoky Mountains National Park.
 
 A U.S. Army Corps of Engineers sanctuary.
 
-[Source page](https://acbmedia.org/2022/11/22/tour-38-riverlands-migratory-bird-sanctuary-us-army-corp-of-engineers/)
+[Source page](https://acbmedia.org/2022/11/22/tour-38-riverlands-migratory-bird-sanctuary-us-army-corp-of-engineers/){: aria-label="Source page for Riverlands Migratory Bird Sanctuary"}
 
 **Describer:** Q Media
 
@@ -811,7 +812,7 @@ A U.S. Army Corps of Engineers sanctuary.
 
 The park's totem poles, forest and history.
 
-[Source page](https://acbmedia.org/2022/11/22/tour-28-sitka-national-park/)
+[Source page](https://acbmedia.org/2022/11/22/tour-28-sitka-national-park/){: aria-label="Source page for Sitka National Historical Park"}
 
 **Describer:** Hartley
 
@@ -825,7 +826,7 @@ The park's totem poles, forest and history.
 
 A Minnesota state park, from the 2024 convention.
 
-[Source page](https://acbmedia.org/2024/08/01/wild-river-state-park-minnesota-state-parks-audio-described-tour/)
+[Source page](https://acbmedia.org/2024/08/01/wild-river-state-park-minnesota-state-parks-audio-described-tour/){: aria-label="Source page for Wild River State Park"}
 
 **Describer:** Q Media
 
@@ -839,7 +840,7 @@ A Minnesota state park, from the 2024 convention.
 
 Where the first powered flights took place.
 
-[Source page](https://acbmedia.org/2022/11/22/tour-39-wright-brothers-national-memorial-visitor-center-national-park-service/)
+[Source page](https://acbmedia.org/2022/11/22/tour-39-wright-brothers-national-memorial-visitor-center-national-park-service/){: aria-label="Source page for Wright Brothers National Memorial Visitor Center"}
 
 **Describer:** Q Media
 
@@ -857,7 +858,7 @@ Animals, insects, and the natural world in museum exhibits, and pictures of spac
 
 A short nature experience.
 
-[Source page](https://acbmedia.org/2022/11/22/tour-13-audubon-experience/)
+[Source page](https://acbmedia.org/2022/11/22/tour-13-audubon-experience/){: aria-label="Source page for Audubon Experience"}
 
 **Describer:** Audio Description Associates
 
@@ -869,7 +870,7 @@ A short nature experience.
 
 Spoken descriptions of X-ray images of the universe, one recording for each image. The link plays Cassiopeia A, the remains of an exploded star.
 
-[Source page](https://chandra.si.edu/resources/podcasts/description_audio.html)
+[Source page](https://chandra.si.edu/resources/podcasts/description_audio.html){: aria-label="Source page for Chandra X-ray Observatory: Described Images"}
 
 **More:** [The full archive](https://chandra.si.edu/resources/podcasts/description_audio.html) holds more than 130 described images, newest first.
 
@@ -893,7 +894,7 @@ Spoken descriptions of X-ray images of the universe, one recording for each imag
 
 The elephant in the rotunda of the Smithsonian's National Museum of Natural History.
 
-[Source page](https://acbmedia.org/2022/11/22/tour-09-elephant-diorama-the-smithsonian-museum/)
+[Source page](https://acbmedia.org/2022/11/22/tour-09-elephant-diorama-the-smithsonian-museum/){: aria-label="Source page for Elephant Diorama"}
 
 **Describer:** Audio Description Associates
 
@@ -907,7 +908,7 @@ The elephant in the rotunda of the Smithsonian's National Museum of Natural Hist
 
 The live insect exhibit at the Smithsonian's National Museum of Natural History.
 
-[Source page](https://acbmedia.org/2022/11/22/tour-15-the-insect-zoo/)
+[Source page](https://acbmedia.org/2022/11/22/tour-15-the-insect-zoo/){: aria-label="Source page for The Insect Zoo"}
 
 **Describer:** Audio Description Associates
 

@@ -4,7 +4,7 @@ subtitle: "A Directory of 51 Free Audio-Described Tours of Notable Places, Objec
 description: "Free recorded tours, for blind and low-vision listeners, that describe notable museums, parks, landmarks, historic homes, artworks, and images, each heading linking straight to the recording, and the whole set playable as one list."
 author: "Jamal Mazrui"
 date: "November 2026"
-version: "v1.3.0"
+version: "v1.3.1"
 lang: en-US
 license: "CC BY-SA 4.0"
 license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -15,6 +15,8 @@ keywords:
   - museums
   - national parks
 ---
+
+Version 1.3.1, November 2026
 
 ## Introduction {#introduction}
 
@@ -61,7 +63,7 @@ The list grew from the Audio Description Project (ADP) of the American Council o
 - 51 tours in 5 groups; the largest is [Historic Homes and History Museums](#cat-historic-homes-and-history-museums), with 22.
 - 40 of the 51 come from ACB's convention podcast; the other 11 were posted by the places themselves.
 - Of the 43 tours with a known length, half run 52 minutes or less, yet the longest, [White House Visitor Center Exhibits](#tour-white-house-visitor-center-exhibits), runs 254 minutes.
-- 133 tracks can also be played on their own, under the tours they belong to.
+- 132 tracks can also be played on their own, under the tours they belong to.
 - 12 tours are in Washington, DC, more than in any other place.
 
 ## Art Museums (7) {#cat-art-museums}
@@ -648,7 +650,6 @@ Both halls and their architecture described, with directions between them. The l
 - [To the second level by stairs](https://vault.ushmm.org/adaptivemedia/rendition/id_59f626bd6004fa425432a9663e21dc5b01eee6fd) (2 minutes)
 - [Hall of Remembrance](https://vault.ushmm.org/adaptivemedia/rendition/id_3cebd3a7cb57e5769300b8e04d0329d244ac7518) (15 minutes)
 - [Back to coat check by elevator, and conclusion](https://vault.ushmm.org/adaptivemedia/rendition/id_137bca249d98f66bec042c6ca9045683ae4b07df) (2 minutes)
-- [Back to coat check by stairs, and conclusion](https://www.ushmm.org/m/audio/9-End-Stairs.mp3)
 - [Using the museum's listening device](https://vault.ushmm.org/adaptivemedia/rendition/id_66325b35a15b9fce8653a14e135f346412c2eff5) (2 minutes)
 - [To the restrooms from coat check by elevator](https://vault.ushmm.org/adaptivemedia/rendition/id_22d9aa66c2886041416513a1fe67c3d93141f75f) (4 minutes)
 - [To the restrooms from coat check by stairs](https://vault.ushmm.org/adaptivemedia/rendition/id_3f9b4a0247b621ff283d2bd026bee90b9d76639c) (3 minutes)
